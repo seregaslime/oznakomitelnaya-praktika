@@ -1,0 +1,11 @@
+# Compiled binary
+main
+*.o
+*.out
+*.exe
+
+# AI assistant sessions
+.aionrs/
+
+# Temp files
+tempCodeRunnerFile.cpp
